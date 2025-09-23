@@ -1,11 +1,11 @@
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  background-color: #ffffff;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -14,10 +14,11 @@
 }
 
 nav {
-  background: #333;
+  background: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
   padding: 1rem 2rem;
   display: flex;
-  justify-content: center;   /* center the links horizontally */
+  justify-content: flex-end;   /* center the links horizontally */
   gap: 2rem;                 /* spacing between links */
   position: sticky;
   top: 0;
@@ -27,27 +28,32 @@ nav {
 }
 
 nav a {
-  color: white;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 200;
+  color: black;
   text-decoration: none;
-  font-weight: bold;
   transition: color 0.2s;
 }
 
 nav a:hover {
-  color: #646cff;
+  color: #7f7f7f;
 }
 
 header h1 {
   margin: 0;
+  color: black;
   font-size: 2.5rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 100;
 }
 a {
-  font-weight: 500;
-  color: #646cff;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 200;
+  color: black;
   text-decoration: inherit;
 }
 a:hover {
-  color: #535bf2;
+  color: #e0e0e0;
 }
 
 body {
@@ -59,6 +65,16 @@ body {
 h1 {
   font-size: 3.2em;
   line-height: 1.1;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 100;
+  color: black;
+}
+
+h2 {
+  color: black;
+  font-size: 2em;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 300;
 }
 
 #app {
@@ -66,6 +82,7 @@ h1 {
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+  color: #a3a3a3;
 }
 
 .logo {
@@ -75,10 +92,10 @@ h1 {
   transition: filter 300ms;
 }
 .logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
+  filter: drop-shadow(0 0 1em #646cffaa);
 }
 .logo.vanilla:hover {
-  filter: drop-shadow(0 0 2em #f7df1eaa);
+  filter: drop-shadow(0 0 1em #f7df1eaa);
 }
 
 .card {
@@ -94,14 +111,14 @@ button {
   border: 1px solid transparent;
   padding: 0.6em 1.2em;
   font-size: 1em;
-  font-weight: 500;
-  font-family: inherit;
+  font-weight: 100;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   background-color: #1a1a1a;
   cursor: pointer;
   transition: border-color 0.25s;
 }
 button:hover {
-  border-color: #646cff;
+  border-color: #7f7f7f;
 }
 button:focus,
 button:focus-visible {
@@ -114,7 +131,9 @@ button:focus-visible {
     background-color: #ffffff;
   }
   a:hover {
-    color: #747bff;
+    color: #919191;
+    text-decoration: underline;
+    text-decoration-color: #919191;
   }
   button {
     background-color: #f9f9f9;
@@ -133,18 +152,27 @@ button:focus-visible {
   background: white;
   padding: 1.5rem;
   border-radius: 12px;
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+  border: 1px solid #f3f3f3;
   display: flex;              
-  flex-direction: column;      
+  flex-direction: row;      
   align-items: center;         
-  justify-content: space-between; 
-  min-height: 280px;           
+  gap: 1rem;
+  min-height: 100px;       
+  min-width: 100px;    
   transition: transform 0.2s;
+}
+
+.team-member .member-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
 }
 
 
 .team-member:hover {
-  transform: translateY(-5px);
+  /* transform: translateY(-5px); */
+  background-color: #f6f6f6;
 }
 
 .team-member img {
@@ -157,12 +185,16 @@ button:focus-visible {
 .team-member h3 {
   margin: 0.1rem 0 0.25rem;
   color: #1a1a1a;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 100;
 }
 
 .team-member p {
   margin: 0;
   color: #666;
   font-size: 0.9rem;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 100;
 }
 
 

@@ -208,24 +208,74 @@ button:focus-visible {
 .project-items {
   display: flex;
   justify-content: center;
-  gap: 50px;
+  flex-wrap: wrap; /* allow wrapping to prevent overflow */
+  gap: 40px;
   margin-top: 20px;
-  /* flex-wrap: wrap;  */
+  padding: 0 2vw; /* smaller padding so it fits on small screens */
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: hidden; /* safety against rare overflow cases */
 }
 
 .project-item {
   text-align: center;
+  padding: 0; /* remove horizontal padding */
+  max-width: 100%;
 }
 
 .project-item img {
   width: 500px;
-  height: 300px;
+  max-width: 500px; /* cap width on large screens */
+  height: 300px; 
   border: 1px solid #f3f3f3;
   border-radius: 12px;
   object-fit: cover;
   transition: transform 0.2s ease;
+  box-sizing: border-box;
 }
 
 .project-item img:hover {
   transform: scale(1.01);
+}
+
+/* Responsive breakpoints */
+@media (max-width: 1024px) {
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .team-member img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .team-member h3 {
+    font-size: 1.1rem;
+  }
+
+  .team-member p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .project-items {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    padding: 0 4vw;
+  }
+
+  .project-item img {
+    width: 100%;
+    max-width: 90vw; /* ensures no overflow on any device */
+  }
 }

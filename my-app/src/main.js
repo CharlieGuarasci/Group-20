@@ -107,6 +107,22 @@ function loadProjectPage() {
             </a>
           </div>
         </div>
+    <br>
+      <h2>A3</h2>
+        <div class="project-items">
+          <div class="project-item">
+            <p>Report</p>
+            <a href="/pdfs/a3-report.pdf" target="_blank">
+              <img src="a3-report-img.png" />
+            </a>
+          </div>
+          <div class="project-item">
+            <p>Presentation</p>
+            <a href="/pdfs/a3-slides.pdf" target="_blank">
+              <img src="a3-slides-img.png" />
+            </a>
+          </div>
+        </div>
   </main>
 `
 }
